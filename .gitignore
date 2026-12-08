@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+pctf_env/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/*
+data/processed/*
+data/splits/*
+
+# Model checkpoints
+checkpoints/*
+*.pth
+*.pt
+*.ckpt
+
+# Experiment outputs
+experiments/*
+
+# System files
+.DS_Store
+
+# Secrets
+.env
