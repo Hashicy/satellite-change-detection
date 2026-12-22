@@ -1,0 +1,26 @@
+# Baseline: BIT (Chen et al., IEEE TGRS 2021)
+experiment:
+  name: bit_levir
+  seed: 42
+
+data:
+  dual_view: false
+
+model:
+  name: bit
+  in_channels: 3
+  pretrained: true
+  token_dim: 32
+  num_tokens: 4
+  num_heads: 8
+  enc_depth: 1
+  dec_depth: 4
+  dropout: 0.0
+
+loss:
+  dice_weight: 1.0
+  pos_weight: 1.0
+  consistency:
+    enabled: false
+    weight: 0.0
+    feature_weight: 0.0

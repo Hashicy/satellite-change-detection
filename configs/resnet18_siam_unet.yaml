@@ -1,0 +1,20 @@
+# Control Baseline: ResNet-18 Siamese U-Net (no attention, no consistency)
+experiment:
+  name: resnet18_siam_unet_levir
+  seed: 42
+
+data:
+  dual_view: false
+
+model:
+  name: resnet18_siam_unet
+  in_channels: 3
+  pretrained: true
+
+loss:
+  dice_weight: 1.0
+  pos_weight: 1.0
+  consistency:
+    enabled: false
+    weight: 0.0
+    feature_weight: 0.0

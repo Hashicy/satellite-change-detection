@@ -1,0 +1,27 @@
+# Proposed: PCTF-CD (Full model with weak-anchor perturbation consistency)
+experiment:
+  name: pctf_cd_levir_full
+  seed: 42
+
+data:
+  dual_view: true
+
+model:
+  name: pctf_cd
+  in_channels: 3
+  backbone: resnet18
+  pretrained: true
+  embed_dim: 128
+  num_heads: 4
+  attn_stages: [3, 4]
+  dropout: 0.1
+
+loss:
+  dice_weight: 1.0
+  pos_weight: 1.0
+  consistency:
+    enabled: true
+    weight: 0.5
+    feature_weight: 0.1
+    warmup_epochs: 5
+    mode: mse

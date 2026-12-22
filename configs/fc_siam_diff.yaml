@@ -1,0 +1,21 @@
+# Baseline: FC-Siam-Diff (Daudt et al., ICIP 2018)
+experiment:
+  name: fc_siam_diff_levir
+  seed: 42
+
+data:
+  dual_view: false
+
+model:
+  name: fc_siam_diff
+  in_channels: 3
+  base_channels: 16
+  use_bn: true
+
+loss:
+  dice_weight: 1.0
+  pos_weight: 1.0
+  consistency:
+    enabled: false
+    weight: 0.0
+    feature_weight: 0.0
